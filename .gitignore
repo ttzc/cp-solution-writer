@@ -1,0 +1,17 @@
+# Claude Code 本地配置
+.claude/settings.local.json
+
+# skill 安装/用户元数据（本地安装时由 harness 生成）
+_user_meta.json
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.swp
+*.swo
+*~
+__pycache__/
